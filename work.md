@@ -10,8 +10,8 @@ I am a Backend Developer specializing in robust, secure, and scalable systems. W
 
 ## Work Experience
 
-**Honda R&D India Pvt Ltd as contractor via awign, Gurgaon, India**
-**AI Specialist** (Nov 2025 - Present)
+**Honda R&D India Pvt Ltd, Gurgaon, India**
+**Assistant Manager** (Nov 2025 - Present)
 * Designed and deployed sophisticated Retrieval-Augmented Generation (RAG) architectures using Azure AI Foundry, integrating GPT-5.2 and Claude 4.5 Opus to handle complex industry-specific queries
 * Developed high-accuracy document intelligence systems by implementing Mistral OCR and top open-weight models, streamlining data extraction
 
